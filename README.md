@@ -11,7 +11,7 @@
 
 #### processed data (log-normalized and qc filtered)
 - data/barcodes.tsv.gz (2.93mb): single cell barcodes
-- data/data.mtx.gz (151mb): cell x gene expression matrix
+- data/data.mtx.gz (151mb): gene x cell expression matrix
 - data/features.tsv.gz (1.32kb): genes
 
 #### metadata
